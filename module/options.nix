@@ -43,7 +43,7 @@
             '';
 
             type = lib.types.listOf lib.types.package;
-            default = with pkgs; [busybox git];
+            default = with pkgs; [busybox git gh];
           };
 
           extend = lib.mkOption {
