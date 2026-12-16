@@ -20,7 +20,7 @@
 
           # Allows you to mount your own config from `~/.config/opencode/`
           # Requires `--impure` to be passed during evaluation.
-          # opencode.config.mountHomeConfig = true;
+          opencode.config.mountHomeConfig = true;
           opencode.config.path = ./opencode.jsonc;
 
           env.extend = with pkgs; [nil alejandra];

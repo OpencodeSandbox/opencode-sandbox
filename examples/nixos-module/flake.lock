@@ -9,11 +9,11 @@
         "spectrum": "spectrum"
       },
       "locked": {
-        "lastModified": 1792810338,
-        "narHash": "sha256-0DS+A3BsygKRpKe0qmUWVDSfKqpIHZCpHJagAklE0o4=",
+        "lastModified": 1797352853,
+        "narHash": "sha256-z6iS3gawT+X1deq0xGuvsC/CPSCrfWxQ0pFCUDlQHuU=",
         "owner": "microvm-nix",
         "repo": "microvm.nix",
-        "rev": "4876e2ae2de6ce225f4ccf664ae441128aa3f03a",
+        "rev": "c6b40aba8af7524390a4010e403786e6215ac9e6",
         "type": "github"
       },
       "original": {
@@ -24,11 +24,11 @@
     },
     "nixlib": {
       "locked": {
-        "lastModified": 1793008792,
-        "narHash": "sha256-LfEZqNYu5bLUkNHM11F8HpzKu7lI/p24SAX+0y2DoC8=",
+        "lastModified": 1796898587,
+        "narHash": "sha256-biCYtqy9ZTqe4VHxLHas/0gwVGrY0FqQapzYRGfyL70=",
         "owner": "nix-util",
         "repo": "nixlib",
-        "rev": "6f574dc8d0c9894483f745cb0183a2b1f085d13c",
+        "rev": "7e6d10c7e730cfca9aa9ece8965032959dfc05df",
         "type": "github"
       },
       "original": {
@@ -39,11 +39,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1792502884,
-        "narHash": "sha256-IoNisKcGbUjdd45qCqywGMCYmZ5EnkxezvLII0FWwNA=",
+        "lastModified": 1797333387,
+        "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "02c087f3fe673c9e317f206a627cb6b910336dbe",
+        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
         "type": "github"
       },
       "original": {
@@ -55,11 +55,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1792773339,
-        "narHash": "sha256-rZLrzrC6i+jnTAlvPZHogKDulY7WWDEv9hJeHieO7Zw=",
+        "lastModified": 1797333387,
+        "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "3ec636362e1816bc2f0888fa0fa2c69f1bc9e504",
+        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
         "type": "github"
       },
       "original": {
@@ -77,11 +77,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792744221,
-        "narHash": "sha256-nkZaxLcLKFz3atHSjt8xHtmtvi1i1jpD6DFo3VFxyro=",
+        "lastModified": 1797425162,
+        "narHash": "sha256-/w6PPJ51sCyEbBgcU1KAF+/47GARl1NBy2NSnXNjEQk=",
         "owner": "anomalyco",
         "repo": "opencode",
-        "rev": "74f8d4860f49c563909e6b039b0cc8b454ebce72",
+        "rev": "b35b14708c400ab1d819e0de9471fee94efa2f3a",
         "type": "github"
       },
       "original": {
@@ -99,7 +99,7 @@
       },
       "locked": {
         "lastModified": 0,
-        "narHash": "sha256-Q7MrtJbNrccxFlBwfOtA+4Ssnbl/x8EAI2CfbbQRcBk=",
+        "narHash": "sha256-KpFImy7zhNo8t1RNHA4519+/Py7N7NC+gFfrynJ25W0=",
         "path": "../../.",
         "type": "path"
       },
