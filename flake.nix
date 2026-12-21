@@ -8,7 +8,7 @@
     microvm.url = "github:microvm-nix/microvm.nix";
     microvm.inputs.nixpkgs.follows = "nixpkgs";
 
-    opencode.url = "github:anomalyco/opencode";
+    opencode.url = "github:anomalyco/opencode?ref=v2.6.6";
     opencode.inputs.nixpkgs.follows = "nixpkgs";
   };
 
