@@ -60,6 +60,19 @@
             default = [];
             example = "[pkgs.cowsay]";
           };
+
+          shellHook = lib.mkOption {
+            description = ''
+              A shell hook which is run each time on startup before launching
+              opencode.
+            '';
+
+            type = lib.types.str;
+            default = "";
+            example = ''
+              export GREET="Hello, world!"
+            '';
+          };
         };
       };
     };

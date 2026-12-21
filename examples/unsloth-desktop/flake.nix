@@ -24,6 +24,8 @@
           opencode.config.path = ./opencode.jsonc;
 
           env.extend = with pkgs; [nil alejandra];
+          env.shellHook = ''export GREET="Hello World"'';
+
           forwardPorts = [8888];
         };
       };

@@ -43,18 +43,7 @@
       mountPoint = "/home/user/.config/opencode";
     };
 
-  /*
-  systemd creates missing mount point directories — and their parents —
-  as root when a mount unit starts, so sharing the host's opencode config
-  into ~/.config/opencode leaves ~/.config itself root-owned. that breaks
-  every tool writing under ~/.config: chromium's crashpad database, for
-  example, is pinned to ~/.config relative to the *default* user data dir
-  (it ignores --user-data-dir, see crbug.com/40447560) and hard-crashes
-  during startup when it cannot create its dump directory there. this rule
-  re-asserts the user's ownership at boot: systemd-tmpfiles-setup runs
-  after local-fs.target, which is where the fstab-generated mount units
-  are pulled in, so the directory exists by then and gets fixed up.
-  */
+  # Fixes permission rules related to mounting `.config` as a shared volume
   systemd.tmpfiles.rules =
     lib.optionals
     (config.opencode-sandbox.opencode.config.mountHomeConfig)

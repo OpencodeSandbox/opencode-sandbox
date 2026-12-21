@@ -55,6 +55,8 @@ in {
         echo "${cfg.git.auth.credentials}" | git credential approve
       fi
 
+      ${cfg.env.shellHook}
+
       ${lib.getExe cfg.opencode.package}
 
       status=0
