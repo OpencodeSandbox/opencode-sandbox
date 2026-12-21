@@ -41,6 +41,24 @@ env.extend = {
 };
 ```
 
+## `env.shellHook`
+
+_type_: `string`
+
+_default_: ``
+
+A shell hook which is run each time on startup before launching
+opencode.
+
+### Example
+
+```nix
+env.shellHook = {
+  env.shellHook = export GREET="Hello, world!"
+  ;
+};
+```
+
 ## `forwardPorts`
 
 _type_: `list of 16 bit unsigned integer; between 0 and 65535 (both inclusive)`
