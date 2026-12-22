@@ -43,7 +43,7 @@
             '';
 
             type = lib.types.listOf lib.types.package;
-            default = with pkgs; [busybox git gh];
+            default = with pkgs; [busybox git gh uv python3];
           };
 
           extend = lib.mkOption {
