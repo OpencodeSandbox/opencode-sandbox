@@ -8,7 +8,7 @@
       sandbox = opencode-sandbox.packages.${system}.sandbox.override {
         opencode-sandbox = {
           git.remote.url = "https://github.com/OpencodeSandbox/opencode-sandbox.git";
-          opencode.config = ./opencode.jsonc;
+          opencode.config.path = ./opencode.jsonc;
         };
       };
 

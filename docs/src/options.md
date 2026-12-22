@@ -10,7 +10,7 @@ Virtual machine development environment.
 
 _type_: `list of package`
 
-_default_: `[pkgs.busybox pkgs.git]`
+_default_: `[pkgs.busybox pkgs.git pkgs.gh pkgs.uv pkgs.python3]`
 
 Base packages which make up the agent's default set of tools.
 
@@ -38,6 +38,24 @@ make it easier for you to apply the agent's changes on the host.
 ```nix
 env.extend = {
   env.extend = [pkgs.cowsay];
+};
+```
+
+## `env.shellHook`
+
+_type_: `string`
+
+_default_: ``
+
+A shell hook which is run each time on startup before launching
+opencode.
+
+### Example
+
+```nix
+env.shellHook = {
+  env.shellHook = export GREET="Hello, world!"
+  ;
 };
 ```
 
@@ -267,6 +285,24 @@ Opencode configuration options.
 
 ## `opencode.config`
 
+_type_: `submodule`
+
+Opencode configuration files.
+
+## `opencode.config.mountHomeConfig`
+
+_type_: `boolean`
+
+_default_: `false`
+
+Whether of not to mount `~/.config/opencode/` into the
+sandbox.
+
+Requires `--impure` to be passed during derivation in order
+to run `builtins.getEnv "HOME"`.
+
+## `opencode.config.path`
+
 _type_: `null or (string or absolute path convertible to it)`
 
 Opencode configuration, either as a path to a file or as raw
@@ -275,8 +311,8 @@ JSON/JSONC.
 ### Example
 
 ```nix
-opencode.config = {
-  opencode.config = {
+opencode.config.path = {
+  opencode.config.path = {
     "$schema": "https://opencode.ai/config.json",
     "model": "anthropic/claude-sonnet-4-5",
   };

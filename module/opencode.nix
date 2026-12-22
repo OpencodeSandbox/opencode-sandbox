@@ -5,20 +5,22 @@
 }: let
   cfg = config.opencode-sandbox;
 in {
-  services.getty.autologinUser = lib.mkDefault "user";
   users.users.user = {
     group = "user";
     isNormalUser = true;
     extraGroups = ["wheel"];
+    packages =
+      cfg.env.base
+      ++ cfg.env.extend
+      ++ [cfg.opencode.package];
   };
   users.groups.user = {};
+  services.getty.autologinUser = lib.mkDefault "user";
 
   security.sudo.wheelNeedsPassword = false;
 
-  environment.systemPackages = cfg.env.base ++ cfg.env.extend;
-
-  environment.etc."opencode-sandbox/opencode.jsonc" = lib.mkIf (cfg.opencode.config != null) {
-    text = cfg.opencode.config;
+  environment.etc."opencode-sandbox/opencode.jsonc" = lib.mkIf (cfg.opencode.config.path != null) {
+    text = cfg.opencode.config.path;
   };
 
   programs.bash.shellInit =
@@ -53,6 +55,8 @@ in {
         echo "${cfg.git.auth.credentials}" | git credential approve
       fi
 
+      ${cfg.env.shellHook}
+
       ${lib.getExe cfg.opencode.package}
 
       status=0
@@ -69,7 +73,7 @@ in {
       fi
 
       if [ "$status" -eq 0 ]; then
-        sudo poweroff
+        sudo systemctl poweroff
       fi
     '';
 }
