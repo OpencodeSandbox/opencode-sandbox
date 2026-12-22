@@ -10,7 +10,7 @@ Virtual machine development environment.
 
 _type_: `list of package`
 
-_default_: `[pkgs.busybox pkgs.git pkgs.gh]`
+_default_: `[pkgs.busybox pkgs.git pkgs.gh pkgs.uv pkgs.python3]`
 
 Base packages which make up the agent's default set of tools.
 
